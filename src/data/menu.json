@@ -1,0 +1,335 @@
+{
+  "categories": [
+    {
+      "id": "kabda-sandwiches",
+      "name": "ساندوتشات كبدة",
+      "items": [
+        {
+          "name": "كبدة اسكندراني",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663683169920565.jpg?width=172&height=172",
+          "price": 40
+        },
+        {
+          "name": "كبدة سبايسي",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/1960399186/22d32c99-99b9-48b4-b557-9ca0382f93db_original.jpg?width=172&height=172",
+          "price": 40
+        },
+        {
+          "name": "كبدة رانش",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/6_637750017240713597.jpg?width=172&height=172",
+          "price": 50
+        },
+        {
+          "name": "كبدة تشيلي صوص",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/2_637750017184758606.jpg?width=172&height=172",
+          "price": 50
+        },
+        {
+          "name": "كبدة تشيزى (شيدر سايحة)",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/3_637750017202928632.jpg?width=172&height=172",
+          "price": 50
+        },
+        {
+          "name": "كبدة موتزاريلا",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/1_637750017175025933.jpg?width=172&height=172",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "potatoes",
+      "name": "بطاطس",
+      "items": [
+        {
+          "name": "بطاطس توابل",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663684388039524.jpg?width=172&height=172",
+          "price": 45
+        },
+        {
+          "name": "بطاطس جبنة شيدر",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663681930918735.jpg?width=172&height=172",
+          "price": 60
+        },
+        {
+          "name": "بطاطس هالبينو",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663681938294949.jpg?width=172&height=172",
+          "price": 60
+        },
+        {
+          "name": "بطاطس بالسجق والهالبينو",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/2_637750054000211867.jpg?width=172&height=172",
+          "price": 85
+        },
+        {
+          "name": "بطاطس هالبينو و صوص",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/3_637750054010511909.jpg?width=172&height=172",
+          "price": 65
+        },
+        {
+          "name": "بطاطس لحم دونر و صوص",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/1960399171/81238d9c-eb3c-4fce-a4f5-156500f71bfa_original.jpg?width=172&height=172",
+          "price": 85
+        },
+        {
+          "name": "ساندوتش بطاطس",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/6_637750054072896467.jpg?width=172&height=172",
+          "price": 45
+        },
+        {
+          "name": "ساندوتش بطاطس جبنة شيدر",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/1960399173/971c8b67-7a84-4bd3-b54f-948733c137da_original.jpg?width=172&height=172",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "additions",
+      "name": "إضافات",
+      "items": [
+        {
+          "name": "إضافة صوص",
+          "image": "",
+          "price": 20
+        },
+        {
+          "name": "جبنة",
+          "image": "",
+          "price": 20
+        },
+        {
+          "name": "مشروم",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/Extra_Mushroom638700520904082128.png?width=172&height=172",
+          "price": 20
+        },
+        {
+          "name": "مخلل",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/51648095/b3d1f603-4e14-4f67-8b5d-37460a4bc9b9_original.jpg?width=172&height=172",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "sausage-sandwich",
+      "name": "ساندوتش سجق",
+      "items": [
+        {
+          "name": "سجق جريل",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663684369587549.jpg?width=172&height=172",
+          "price": 45
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name": "ساندوتشات",
+      "items": [
+        {
+          "name": "تشيكن رانشي",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663681950701238.jpg?width=172&height=172",
+          "price": 70
+        },
+        {
+          "name": "تشيكن رانشي موتزاريلا",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/Chicken_Crunchy_Mozzarell638700523452907070.jpg?width=172&height=172",
+          "price": 85
+        },
+        {
+          "name": "تشيكن سوبر كرانشي",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/_Spicy_Zinger_Sandwich_m638287278354738530.jpg?width=172&height=172",
+          "price": 95
+        },
+        {
+          "name": "شاورما دونر لحم",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/%D8%B1%D8%BA%D9%8A%D9%81_%D8%AD%D9%88%D8%A7%D9%88%D8%B4%D9%8A_637346470791748331.jpeg?width=172&height=172",
+          "price": 90
+        },
+        {
+          "name": "سيزر تشيكن",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663681965773724.jpg?width=172&height=172",
+          "price": 90
+        },
+        {
+          "name": "هوت دوج",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663681944661220.jpg?width=172&height=172",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "id": "white-sauce-pasta",
+      "name": "باستا «وايت صوص»",
+      "items": [
+        {
+          "name": "باستا موزاريلا",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663683176890353.jpg?width=172&height=172",
+          "price": 110
+        },
+        {
+          "name": "باستا سجق",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/7_637749296024951522.jpg?width=172&height=172",
+          "price": 120
+        },
+        {
+          "name": "باستا كبدة",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/mmw_638197597837733487?width=172&height=172",
+          "price": 120
+        },
+        {
+          "name": "باستا تشيكن",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/6_637749296073101719.jpg?width=172&height=172",
+          "price": 135
+        },
+        {
+          "name": "باستا كرات اللحم",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/mmw_638197604910276614?width=172&height=172",
+          "price": 170
+        },
+        {
+          "name": "باستا سوسيس",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/Hot_Dog_Pasta638700532742944575.jpg?width=172&height=172",
+          "price": 135
+        },
+        {
+          "name": "باستا ميكس لحوم",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/2_637749296144941858.jpg?width=172&height=172",
+          "price": 180
+        },
+        {
+          "name": "باستا كريمي",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/chickencordonbleupastafin638700532533486436.jpg?width=172&height=172",
+          "price": 160
+        }
+      ]
+    },
+    {
+      "id": "hawawshi",
+      "name": "حواوشي",
+      "items": [
+        {
+          "name": "رغيف حواوشي كلاسيك",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/31-08-2021_Talabat_E_637663681924758750.jpg?width=172&height=172",
+          "price": 60
+        },
+        {
+          "name": "رغيف حواوشي موزاريلا",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/2_637750012874872598.jpg?width=172&height=172",
+          "price": 75
+        },
+        {
+          "name": "رغيف حواوشي ميكس جبن",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/4_637750012576904064.jpg?width=172&height=172",
+          "price": 80
+        },
+        {
+          "name": "رغيف حواوشي سجق",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/3_637750012562991332.jpg?width=172&height=172",
+          "price": 75
+        },
+        {
+          "name": "رغيف حواوشي كبدة",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/2_637750012554181310.jpg?width=172&height=172",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "name": "مشروبات باردة",
+      "items": [
+        {
+          "name": "مشروب غازي 330ML",
+          "image": "",
+          "price": 25
+        },
+        {
+          "name": "مشروب غازي 200ML",
+          "image": "",
+          "price": 15
+        },
+        {
+          "name": "مياه معدنية كبيرة",
+          "image": "",
+          "price": 20
+        },
+        {
+          "name": "مياه معدنية صغيرة",
+          "image": "",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "keto-diet",
+      "name": "كيتو دايت",
+      "items": [
+        {
+          "name": "وجبة كيتو دايت بيف",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/Keto_Diet_Beef638700520379185036.jpg?width=172&height=172",
+          "price": 200
+        },
+        {
+          "name": "وجبة كيتو دايت تشيكن",
+          "image": "https://images.deliveryhero.io/image/talabat/MenuItems/Keto_Chicken_Meal638700519219954046.jpg?width=172&height=172",
+          "price": 180
+        },
+        {
+          "name": "وجبة سيزر سلط دايت",
+          "image": "",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "name": "طاسة",
+      "items": [
+        {
+          "name": "طاسة دجاج",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/51625810/5cce58d9-0a77-4d29-bcf2-52b66e396dde.jpg?width=172&height=172",
+          "price": 135
+        },
+        {
+          "name": "طاسة كبدة",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/51625811/110ff1d3-c602-4b79-8402-545fdf6f9868.jpg?width=172&height=172",
+          "price": 120
+        },
+        {
+          "name": "طاسة سجق",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/51625844/cbd3e957-13d6-46c3-a871-53eb55c85012.jpg?width=172&height=172",
+          "price": 120
+        },
+        {
+          "name": "طاسة كريسبى",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/51625856/91a2c934-daca-46b9-a0a2-32525faa1b39.jpg?width=172&height=172",
+          "price": 160
+        },
+        {
+          "name": "طاسة فرايز",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/51625849/9e0051e6-87c1-4318-801d-8aadd7406299.jpg?width=172&height=172",
+          "price": 110
+        }
+      ]
+    },
+    {
+      "id": "customer-orders",
+      "name": "طلبات الزبون",
+      "items": [
+        {
+          "name": "ربع كبدة",
+          "image": "",
+          "price": 110
+        },
+        {
+          "name": "ربع سجق",
+          "image": "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/606831/product/1960399213/ebbeb4ac-849b-45b0-8e44-61d17cdb10cf_original.jpg?width=172&height=172",
+          "price": 120
+        },
+        {
+          "name": "ربع كفتة",
+          "image": "",
+          "price": 130
+        }
+      ]
+    }
+  ]
+}
